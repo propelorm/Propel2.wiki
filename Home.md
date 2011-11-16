@@ -20,7 +20,7 @@ Please find the roadmap as discussed during the IRC Meeting held on Wednesday, 5
 
 * Introducing a "commons" logic (useful for shared information between the Platform (buildtime) and Adapters (runtime).
 
-* Refactoring Adapters to be more generic (Proxy connection or something else).
+* Refactoring Adapters to be more generic (Proxy connection or something else). **OK**
 
 * Adding new named exceptions.
 
