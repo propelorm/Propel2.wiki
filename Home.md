@@ -1,6 +1,36 @@
 Welcome to the Propel2 wiki!
 
+### The Propel2 Roadmap
 
-## Contribute ##
+Please find the roadmap as discussed during the IRC Meeting held on Wednesday, 5th October 2011:
+
+* Removing all `require()` and adding **namespaces**, that means the directory structure will be modified to follow the PSR-0 specification. **OK**
+
+* Adding an autoloader component, probably the [Symfony2 ClassLoader Component](https://github.com/symfony/ClassLoader). **OK**
+
+* Fixing CS. **OK**
+
+* Fixing naming. **OK**
+
+* Removing Phing and related stuffs.
+
+* Removing late-static-binding hacks;
+
+* Adding a new component to handle the "console logic" : [Symfony2 Console Component](https://github.com/symfony/Console) is suitable for that part.
+
+* Introducing a "commons" logic (useful for shared information between the Platform (buildtime) and Adapters (runtime).
+
+* Refactoring Adapters to be more generic (Proxy connection or something else).
+
+* Adding new named exceptions.
+
+* Adding a new (or real) logging part: probably Monolog.
+
+* Refactoring builders by using Twig instead of plain old PHP to generate PHP.
+
+* Removing PEER classes.
+
+
+### Contribute
 
 [Coding Standards](https://github.com/propelorm/Propel2/wiki/Coding-Standards)
