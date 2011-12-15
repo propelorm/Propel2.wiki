@@ -22,7 +22,7 @@ Please find the roadmap as discussed during the IRC Meeting held on Wednesday, 5
 
 * Refactoring Adapters to be more generic (Proxy connection or something else). **OK**
 
-* Adding new named exceptions.
+* Adding new named exceptions. **OK**
 
 * Adding a new (or real) logging part: probably Monolog.
 
