@@ -12,11 +12,11 @@ Please find the roadmap as discussed during the IRC Meeting held on Wednesday, 5
 
 * Fixing naming. **OK**
 
-* Removing Phing and related stuffs.
+* Removing Phing and related stuffs. **WIP**
 
-* Removing late-static-binding hacks;
+* Removing late-static-binding hacks. **WIP**
 
-* Adding a new component to handle the "console logic" : [Symfony2 Console Component](https://github.com/symfony/Console) is suitable for that part.
+* Adding a new component to handle the "console logic" : [Symfony2 Console Component](https://github.com/symfony/Console) is suitable for that part. **WIP**
 
 * Introducing a "commons" logic (useful for shared information between the Platform (buildtime) and Adapters (runtime).
 
@@ -30,6 +30,7 @@ Please find the roadmap as discussed during the IRC Meeting held on Wednesday, 5
 
 * Removing PEER classes.
 
+* Moved Base* classes to a better location, with a better name (`Om/BaseBook.php` => `Base/Book.php` for instance) **WIP**
 
 ### Contribute
 
