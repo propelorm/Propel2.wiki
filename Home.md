@@ -24,7 +24,7 @@ Please find the roadmap as discussed during the IRC Meeting held on Wednesday, 5
 
 * Adding new named exceptions. **OK**
 
-* Adding a new (or real) logging part: probably Monolog.
+* Adding a new (or real) logging part: probably Monolog. **OK**
 
 * Refactoring builders by using Twig instead of plain old PHP to generate PHP.
 
