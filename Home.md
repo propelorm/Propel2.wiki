@@ -4,33 +4,33 @@ Welcome to the Propel2 wiki!
 
 Please find the roadmap as discussed during the IRC Meeting held on Wednesday, 5th October 2011:
 
-* Removing all `require()` and adding **namespaces**, that means the directory structure will be modified to follow the PSR-0 specification. **OK**
+* **[OK]** Removing all `require()` and adding **namespaces**, that means the directory structure will be modified to follow the PSR-0 specification.
 
-* Adding an autoloader component, probably the [Symfony2 ClassLoader Component](https://github.com/symfony/ClassLoader). **OK**
+* **[OK]** Adding an autoloader component, probably the [Symfony2 ClassLoader Component](https://github.com/symfony/ClassLoader).
 
-* Fixing CS. **OK**
+* **[OK]** Fixing CS.
 
-* Fixing naming. **OK**
+* **[OK]** Fixing naming.
 
-* Removing Phing and related stuffs. **WIP**
+* **[WIP]** Removing Phing and related stuffs.
 
-* Removing late-static-binding hacks. **WIP**
+* **[WIP]** Removing late-static-binding hacks.
 
-* Adding a new component to handle the "console logic" : [Symfony2 Console Component](https://github.com/symfony/Console) is suitable for that part. **WIP**
+* **[WIP]** Adding a new component to handle the "console logic" : [Symfony2 Console Component](https://github.com/symfony/Console) is suitable for that part.
 
 * Introducing a "commons" logic (useful for shared information between the Platform (buildtime) and Adapters (runtime).
 
-* Refactoring Adapters to be more generic (Proxy connection or something else). **OK**
+* **[OK]** Refactoring Adapters to be more generic (Proxy connection or something else).
 
-* Adding new named exceptions. **OK**
+* **[OK]** Adding new named exceptions.
 
-* Adding a new (or real) logging part: probably Monolog. **OK**
+* **[OK]** Adding a new (or real) logging part: probably Monolog.
 
 * Refactoring builders by using Twig instead of plain old PHP to generate PHP.
 
 * Removing PEER classes.
 
-* Moved Base* classes to a better location, with a better name (`Om/BaseBook.php` => `Base/Book.php` for instance) **WIP**
+* **[WIP]** Moved Base* classes to a better location, with a better name (`Om/BaseBook.php` => `Base/Book.php` for instance).
 
 ### Contribute
 
