@@ -6,7 +6,7 @@ Please find the roadmap as discussed during the IRC Meeting held on Wednesday, 5
 
 * **[OK]** Removing all `require()` and adding **namespaces**, that means the directory structure will be modified to follow the PSR-0 specification.
 
-* **[OK]** Adding an autoloader component, probably the [Symfony2 ClassLoader Component](https://github.com/symfony/ClassLoader).
+* **[OK]** Adding an autoloader component, probably the [Symfony2 ClassLoader Component](https://github.com/symfony/ClassLoader). Note: **Composer** has been used.
 
 * **[OK]** Fixing CS.
 
