@@ -16,7 +16,7 @@ Please find the roadmap as discussed during the IRC Meeting held on Wednesday, 5
 
 * **[WIP]** Removing late-static-binding hacks.
 
-* **[WIP]** Adding a new component to handle the "console logic" : [Symfony2 Console Component](https://github.com/symfony/Console) is suitable for that part.
+* **[OK]** Adding a new component to handle the "console logic" : [Symfony2 Console Component](https://github.com/symfony/Console) is suitable for that part.
 
 * Introducing a "commons" logic (useful for shared information between the Platform (buildtime) and Adapters (runtime).
 
