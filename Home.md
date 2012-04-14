@@ -14,7 +14,7 @@ Please find the roadmap as discussed during the IRC Meeting held on Wednesday, 5
 
 * **[WIP]** Removing Phing and related stuffs.
 
-* **[WIP]** Removing late-static-binding hacks.
+* **[OK]** Removing late-static-binding hacks.
 
 * **[OK]** Adding a new component to handle the "console logic" : [Symfony2 Console Component](https://github.com/symfony/Console) is suitable for that part.
 
@@ -28,9 +28,9 @@ Please find the roadmap as discussed during the IRC Meeting held on Wednesday, 5
 
 * Refactoring builders by using Twig instead of plain old PHP to generate PHP.
 
-* Removing PEER classes.
+* **[WIP]** Removing PEER classes.
 
-* **[WIP]** Moved Base* classes to a better location, with a better name (`Om/BaseBook.php` => `Base/Book.php` for instance).
+* **[OK]** Moved Base* classes to a better location, with a better name (`Om/BaseBook.php` => `Base/Book.php` for instance).
 
 ### Contribute
 
