@@ -26,11 +26,13 @@ Please find the roadmap as discussed during the IRC Meeting held on Wednesday, 5
 
 * **[OK]** Adding a new (or real) logging part: probably Monolog.
 
-* Refactoring builders by using Twig instead of plain old PHP to generate PHP.
+* **[POSTPONED]** Refactoring builders by using Twig instead of plain old PHP to generate PHP.
 
 * **[WIP]** Removing PEER classes.
 
 * **[OK]** Moved Base* classes to a better location, with a better name (`Om/BaseBook.php` => `Base/Book.php` for instance).
+
+* **[OK]** Removing the old validation system, and use a behavior to integrate the Symfony2 Validator component.
 
 ### Contribute
 
