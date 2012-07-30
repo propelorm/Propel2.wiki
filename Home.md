@@ -12,7 +12,7 @@ Please find the roadmap as discussed during the IRC Meeting held on Wednesday, 5
 
 * **[OK]** Fixing naming.
 
-* **[WIP]** Removing Phing and related stuffs.
+* **[OK]** Removing Phing and related stuffs.
 
 * **[OK]** Removing late-static-binding hacks.
 
