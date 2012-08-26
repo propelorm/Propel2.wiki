@@ -1,6 +1,6 @@
 # Propel2 Coding Standards #
 
-We use the Symfony2 convention, here is a short example (from http://symfony.com/doc/current/contributing/code/standards.html
+We use the [PSR-0](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-0.md), [PSR-1](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-1-basic-coding-standard.md), [PSR-2](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md) convention of [php-fig](http://www.php-fig.org/)
 
 ``` php
 <?php
@@ -53,10 +53,10 @@ class Foo
 Structure
 ------------
 
-* Never use short tags (`<?`);
 * Don't end class files with the usual `?>` closing tag;
 * Indentation is done by 4 spaces, don't use tabs;
-* Use the linefeed character (`0x0A`) to end lines;
+* All PHP files MUST use the Unix LF (linefeed) line ending.
+* All PHP files MUST end with a single blank line.
 * Add a single space after each comma delimiter;
 * Don't put spaces after an opening parenthesis and before a closing one;
 * Add a single space around operators (`==`, `&&`, ...);
