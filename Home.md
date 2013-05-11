@@ -28,7 +28,7 @@ Please find the roadmap as discussed during the IRC Meeting held on Wednesday, 5
 
 * **[POSTPONED]** Refactoring builders by using Twig instead of plain old PHP to generate PHP.
 
-* **[WIP]** Removing PEER classes.
+* **[OK]** Removing PEER classes.
 
 * **[OK]** Moved Base* classes to a better location, with a better name (`Om/BaseBook.php` => `Base/Book.php` for instance).
 
