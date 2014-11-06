@@ -35,6 +35,8 @@ Welcome to the Propel2 wiki!
 
 * **[OK]** Removing the old validation system, and use a behavior to integrate the Symfony2 Validator component.
 
+* **[ISSUE 608]** Allow PHP in Migrations
+
 ### Contribute
 
 [Coding Standards](https://github.com/propelorm/Propel2/wiki/Coding-Standards)
