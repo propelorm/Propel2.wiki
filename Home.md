@@ -2,6 +2,15 @@ Welcome to the Propel2 wiki!
 
 ### The Propel2 Roadmap
 
+* **[[PR #795](https://github.com/propelorm/Propel2/pull/795)]** Refactoring builders by splitting all builders up in little component and using template engine instead of plain old PHP to generate PHP.
+
+* **[[PR #795](https://github.com/propelorm/Propel2/pull/795)]** Implementing UnitOfWork and Data-Mapper, by extracting database persisting&fetching from the object model into new classes.
+
+* **[[ISSUE 608](https://github.com/propelorm/Propel2/issues/608)]** Allow PHP in Migrations
+
+----
+
+*Already finished:*
 
 * **[OK]** Removing all `require()` and adding **namespaces**, that means the directory structure will be modified to follow the PSR-0 specification.
 
@@ -25,17 +34,11 @@ Welcome to the Propel2 wiki!
 
 * **[OK]** Adding a new (or real) logging part: probably Monolog.
 
-* **[PR #795]** Refactoring builders by splitting all builders up in little component and using template engine instead of plain old PHP to generate PHP.
-
-* **[PR #795]** Implementing UnitOfWork and Data-Mapper, by extracting database persisting&fetching from the object model into new classes.
-
 * **[OK]** Removing PEER classes.
 
 * **[OK]** Moved Base* classes to a better location, with a better name (`Om/BaseBook.php` => `Base/BaseBook.php` for instance).
 
 * **[OK]** Removing the old validation system, and use a behavior to integrate the Symfony2 Validator component.
-
-* **[ISSUE 608]** Allow PHP in Migrations
 
 ### Contribute
 
