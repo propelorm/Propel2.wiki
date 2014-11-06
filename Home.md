@@ -2,7 +2,6 @@ Welcome to the Propel2 wiki!
 
 ### The Propel2 Roadmap
 
-Please find the roadmap as discussed during the IRC Meeting held on Wednesday, 5th October 2011:
 
 * **[OK]** Removing all `require()` and adding **namespaces**, that means the directory structure will be modified to follow the PSR-0 specification.
 
