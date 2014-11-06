@@ -31,7 +31,7 @@ Welcome to the Propel2 wiki!
 
 * **[OK]** Removing PEER classes.
 
-* **[OK]** Moved Base* classes to a better location, with a better name (`Om/BaseBook.php` => `Base/Book.php` for instance).
+* **[OK]** Moved Base* classes to a better location, with a better name (`Om/BaseBook.php` => `Base/BaseBook.php` for instance).
 
 * **[OK]** Removing the old validation system, and use a behavior to integrate the Symfony2 Validator component.
 
