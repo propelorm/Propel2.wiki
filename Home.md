@@ -26,7 +26,9 @@ Please find the roadmap as discussed during the IRC Meeting held on Wednesday, 5
 
 * **[OK]** Adding a new (or real) logging part: probably Monolog.
 
-* **[POSTPONED]** Refactoring builders by using Twig instead of plain old PHP to generate PHP.
+* **[PR #795]** Refactoring builders by splitting all builders up in little component and using template engine instead of plain old PHP to generate PHP.
+
+* **[PR #795]** Implementing UnitOfWork and Data-Mapper, by extracting database persisting&fetching from the object model into new classes.
 
 * **[OK]** Removing PEER classes.
 
