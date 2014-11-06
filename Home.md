@@ -4,7 +4,7 @@ Welcome to the Propel2 wiki!
 
 * **[[PR #795](https://github.com/propelorm/Propel2/pull/795)]** Refactoring builders by splitting all builders up in little component and using template engine instead of plain old PHP to generate PHP.
 
-* **[[PR #795](https://github.com/propelorm/Propel2/pull/795)]** Implementing UnitOfWork and Data-Mapper, by extracting database persisting&fetching from the object model into new classes.
+* **[[PR #795](https://github.com/propelorm/Propel2/pull/795)]** Implementing UnitOfWork and Data-Mapper, by extracting database persisting&fetching from the object model into new classes. Remove tightly coupling of SQL and Propel by moving some code generation to platform classes. 
 
 * **[[ISSUE 608](https://github.com/propelorm/Propel2/issues/608)]** Allow PHP in Migrations
 
