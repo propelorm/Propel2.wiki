@@ -2,6 +2,8 @@ Welcome to the Propel2 wiki!
 
 ### The Propel2 Roadmap
 
+See https://github.com/propelorm/Propel2/projects/1
+
 * **[[data-mapper](https://github.com/propelorm/Propel2/tree/data-mapper)]** Refactoring builders by splitting all builders up in little component, using a oop php class generator, and using a template engine instead of plain old PHP to generate PHP.
 
 * **[[data-mapper](https://github.com/propelorm/Propel2/tree/data-mapper)]** Implementing UnitOfWork and Data-Mapper, by extracting database persisting&fetching from the object model into new classes. Remove tightly coupling of SQL and Propel by moving some code generation to platform classes. 
