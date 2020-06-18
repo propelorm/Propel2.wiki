@@ -2,13 +2,19 @@ Welcome to the Propel2 wiki!
 
 ### The Propel2 Roadmap
 
-See https://github.com/propelorm/Propel2/projects/1
+We are preparing Propel2 for a stable release (https://github.com/propelorm/Propel2/milestone/5).
+Our goal is to reduce BC-breaking impact, but also push architectural cleanup initiatives started many years ago.
 
+Items on reconsideration for the Stable release:
 * **[[data-mapper](https://github.com/propelorm/Propel2/tree/data-mapper)]** Refactoring builders by splitting all builders up in little component, using a oop php class generator, and using a template engine instead of plain old PHP to generate PHP.
 
 * **[[data-mapper](https://github.com/propelorm/Propel2/tree/data-mapper)]** Implementing UnitOfWork and Data-Mapper, by extracting database persisting&fetching from the object model into new classes. Remove tightly coupling of SQL and Propel by moving some code generation to platform classes. 
 
 * **[[ISSUE 608](https://github.com/propelorm/Propel2/issues/608)]** Allow PHP in Migrations
+
+The problem is that last a few years Propel2 didn't get any updates or governance. That created quite a tech dept on outdated dependencies. So before the Stable release, there will be a few Alpha releases (and finishing with Beta) during the stabilization phase (update dependencies, recover CI, merge bugfixes and quick wins). 
+Following Alpha releases are expected to be BC. 
+The scope of these changes you can find under Beta milestone https://github.com/propelorm/Propel2/milestone/4.
 
 ----
 
