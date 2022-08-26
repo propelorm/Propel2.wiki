@@ -1,0 +1,2 @@
+![image](https://user-images.githubusercontent.com/63261574/186860278-47c28660-eca5-42d3-9763-bcd5b749ed0a.png)
+I am get above error while trying to promote my user 'admin' to insert into the db with propel. Please someone help.
